@@ -1,0 +1,16 @@
+{
+  "name": "Silsila Labs",
+  "short_name": "Silsila Labs",
+  "description": "Small, careful apps for everyday life.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#FBF7F1",
+  "theme_color": "#251C28",
+  "icons": [
+    {
+      "src": "/assets/logos/silsila.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,47 +1,122 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Privacy policy · Silsila Labs</title>
-<link rel="stylesheet" href="/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · Silsila Labs</title>
+  <meta name="description" content="How Silsila Labs handles your data across Qadr, Sabr, and silsilalabs.com.">
+  <meta name="theme-color" content="#FBF7F1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#17131A" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://silsilalabs.com/privacy/">
+  <link rel="icon" type="image/svg+xml" href="/assets/logos/silsila.svg">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/tokens.css">
+  <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-<main>
-<header><div class="mark" aria-hidden="true">S</div><a class="brand" href="/">Silsila Labs</a></header>
-<h1>Privacy policy</h1>
-<p class="muted">Last updated 7 December 2026</p>
-<p>This policy covers the apps published by Silsila Labs, including Qadr and Sabr, and the website silsilalabs.com.</p>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<h2>What we collect</h2>
-<ul>
-<li><strong>Account details.</strong> When you sign in, including with Google, we receive your name, email address and profile picture. We use them only to create your account and show who is signed in.</li>
-<li><strong>What you put into an app.</strong> For example budgets and transactions in Qadr, or medicines and doses in Sabr. This data belongs to you.</li>
-<li><strong>Basic technical data</strong> such as error logs, used to keep the apps working.</li>
-</ul>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand-link" href="/" aria-label="Silsila Labs — Home">
+        <img class="brand-lockup logo-light" src="/assets/logos/silsila-lockup.svg" width="128" height="34" alt="Silsila Labs">
+        <img class="brand-lockup logo-dark" src="/assets/logos/silsila-lockup-on-dark.svg" width="128" height="34" alt="Silsila Labs">
+      </a>
 
-<h2>How we use it</h2>
-<p>Only to run the app you are using and to support you. We do not sell your data, use it for advertising, or share it with third parties except the service providers that host the apps.</p>
+      <div class="header-actions">
+        <nav class="site-nav" aria-label="Primary">
+          <a href="/#apps">Apps</a>
+          <a href="/#principles" data-nav-secondary>Philosophy</a>
+          <a href="/privacy/" aria-current="page">Privacy</a>
+        </nav>
 
-<h2>Google user data</h2>
-<p>When you choose Sign in with Google, we request only your basic profile (name, email, picture). Our use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. We do not access your Gmail, Drive, Contacts or any other Google data.</p>
+        <button type="button" class="theme-toggle" id="theme-toggle" data-theme-toggle aria-label="Switch theme" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <span class="theme-toggle-text" data-theme-label>Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-<h2>Where it is stored</h2>
-<p>Each app keeps its own separate database, hosted with Supabase. Data in one app is not shared with another app. Data is encrypted in transit.</p>
+  <main id="main" class="prose-page">
+    <div class="wrap prose-wrap">
+      <a class="back-link" href="/">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+        Back to Silsila Labs
+      </a>
 
-<h2>Your choices</h2>
-<p>You can ask us at any time to export or delete your account and all its data by emailing <a href="mailto:privacy@silsilalabs.com">privacy@silsilalabs.com</a>. We act on requests within 30 days. You can also remove the app's access from your Google Account settings.</p>
+      <div class="prose-header">
+        <h1>Privacy policy</h1>
+        <p class="prose-updated">Last updated 7 December 2026</p>
+      </div>
 
-<h2>Children</h2>
-<p>Our apps are not directed at children under 13.</p>
+      <div class="prose-summary">
+        <img src="/assets/logos/silsila.svg" width="32" height="32" alt="" aria-hidden="true">
+        <p>This policy covers the apps published by Silsila Labs, including Qadr and Sabr, and the website silsilalabs.com.</p>
+      </div>
 
-<h2>Changes</h2>
-<p>If we change this policy we will update the date above, and tell you in the app if the change is significant.</p>
+      <div class="prose-body">
+        <h2>What we collect</h2>
+        <ul>
+          <li><strong>Account details.</strong> When you sign in, including with Google, we receive your name, email address and profile picture. We use them only to create your account and show who is signed in.</li>
+          <li><strong>What you put into an app.</strong> For example budgets and transactions in Qadr, or medicines and doses in Sabr. This data belongs to you.</li>
+          <li><strong>Basic technical data</strong> such as error logs, used to keep the apps working.</li>
+        </ul>
 
-<h2>Contact</h2>
-<p>Silsila Labs · <a href="mailto:privacy@silsilalabs.com">privacy@silsilalabs.com</a></p>
+        <h2>How we use it</h2>
+        <p>Only to run the app you are using and to support you. We do not sell your data, use it for advertising, or share it with third parties except the service providers that host the apps.</p>
 
-<footer class="muted"><a href="/">Home</a> · © 2026 Silsila Labs</footer>
-</main>
+        <h2>Google user data</h2>
+        <p>When you choose Sign in with Google, we request only your basic profile (name, email, picture). Our use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. We do not access your Gmail, Drive, Contacts or any other Google data.</p>
+
+        <h2>Where it is stored</h2>
+        <p>Each app keeps its own separate database, hosted with Supabase. Data in one app is not shared with another app. Data is encrypted in transit.</p>
+
+        <h2>Your choices</h2>
+        <p>You can ask us at any time to export or delete your account and all its data by emailing <a href="mailto:privacy@silsilalabs.com">privacy@silsilalabs.com</a>. We act on requests within 30 days. You can also remove the app's access from your Google Account settings.</p>
+
+        <h2>Children</h2>
+        <p>Our apps are not directed at children under 13.</p>
+
+        <h2>Changes</h2>
+        <p>If we change this policy we will update the date above, and tell you in the app if the change is significant.</p>
+
+        <h2>Contact</h2>
+        <p>Silsila Labs · <a href="mailto:privacy@silsilalabs.com">privacy@silsilalabs.com</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <a class="footer-brand" href="/" aria-label="Silsila Labs — Home">
+          <img class="logo-light" src="/assets/logos/silsila-lockup.svg" width="105" height="28" alt="Silsila Labs">
+          <img class="logo-dark" src="/assets/logos/silsila-lockup-on-dark.svg" width="105" height="28" alt="Silsila Labs">
+        </a>
+
+        <div class="footer-links">
+          <a href="/">Home</a>
+          <a href="/#apps">Apps</a>
+          <a href="https://github.com/silsilalabs">GitHub</a>
+          <a href="mailto:privacy@silsilalabs.com">privacy@silsilalabs.com</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Silsila Labs · Independent studio in the UAE.</p>
+        <p>This site sets no cookies and runs no analytics.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/main.js" defer></script>
 </body>
 </html>

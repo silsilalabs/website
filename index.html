@@ -1,23 +1,362 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Silsila Labs</title>
-<meta name="description" content="Silsila Labs makes small, careful apps for everyday life.">
-<link rel="stylesheet" href="/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Silsila Labs — Small, careful apps for everyday life</title>
+  <meta name="description" content="Silsila Labs is an independent studio building a family of small, careful apps — including Qadr Budget Tracker and Sabr Health Tracker — on one shared design foundation.">
+  <meta name="theme-color" content="#FBF7F1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#17131A" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="Silsila Labs">
+  <meta property="og:description" content="Small, careful apps for everyday life. Home of Qadr Budget Tracker and Sabr Health Tracker.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://silsilalabs.com/">
+  <meta property="og:site_name" content="Silsila Labs">
+  <link rel="canonical" href="https://silsilalabs.com/">
+  <link rel="icon" type="image/svg+xml" href="/assets/logos/silsila.svg">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <script src="/theme.js"></script>
+  <link rel="stylesheet" href="/tokens.css">
+  <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-<main>
-<header><div class="mark" aria-hidden="true">S</div><a class="brand" href="/">Silsila Labs</a></header>
-<h1>Small, careful apps for everyday life.</h1>
-<p>Silsila Labs is an independent studio building a family of apps that share one design and one sign-in.</p>
-<h2>Apps</h2>
-<ul class="apps">
-<li><strong>Qadr</strong><br><span class="muted">Personal budgeting: accounts, spending and insights.</span></li>
-<li><strong>Sabr</strong><br><span class="muted">Health tracking: medicines, doses and history.</span></li>
-</ul>
-<footer class="muted"><a href="/privacy/">Privacy policy</a> · <a href="mailto:hello@silsilalabs.com">hello@silsilalabs.com</a> · © 2026 Silsila Labs</footer>
-</main>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand-link" href="/" aria-label="Silsila Labs — Home">
+        <img class="brand-lockup logo-light" src="/assets/logos/silsila-lockup.svg" width="128" height="34" alt="Silsila Labs">
+        <img class="brand-lockup logo-dark" src="/assets/logos/silsila-lockup-on-dark.svg" width="128" height="34" alt="Silsila Labs">
+      </a>
+
+      <div class="header-actions">
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#apps">Apps</a>
+          <a href="#principles" data-nav-secondary>Philosophy</a>
+          <a href="/privacy/">Privacy</a>
+        </nav>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" data-theme-toggle aria-label="Switch theme" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <span class="theme-toggle-text" data-theme-label>Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Independent app studio</p>
+          <h1>Small, careful apps for everyday life.</h1>
+          <p class="hero-lead">
+            Silsila Labs builds a family of focused tools on one shared design foundation — calm interfaces, clear boundaries around your data, and software that stays out of your way.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#apps">
+              Explore the apps
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn" href="#principles">How we design</a>
+          </div>
+        </div>
+
+        <aside class="family-card" aria-label="Silsila Labs app family">
+          <div class="family-card-head">
+            <img class="family-studio-mark" src="/assets/logos/silsila.svg" width="44" height="44" alt="Silsila Labs studio mark">
+            <div>
+              <div class="family-card-title">Silsila Labs</div>
+              <div class="family-card-sub">Shared design foundation</div>
+            </div>
+          </div>
+
+          <div class="family-chain">
+            <a class="family-row" href="#qadr" data-brand="qadr">
+              <img class="family-row-mark" src="/assets/logos/qadr.svg" width="40" height="40" alt="">
+              <div class="family-row-meta">
+                <div class="family-row-name">
+                  <strong>Qadr</strong>
+                  <span class="family-row-role">Budget Tracker</span>
+                </div>
+                <span class="family-row-platform">Web · Android</span>
+              </div>
+              <svg class="family-row-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+            </a>
+
+            <a class="family-row" href="#sabr" data-brand="sabr">
+              <img class="family-row-mark" src="/assets/logos/sabr.svg" width="40" height="40" alt="">
+              <div class="family-row-meta">
+                <div class="family-row-name">
+                  <strong>Sabr</strong>
+                  <span class="family-row-role">Health Tracker</span>
+                </div>
+                <span class="family-row-platform">Android</span>
+              </div>
+              <svg class="family-row-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+            </a>
+
+            <div class="family-row family-row-future" aria-label="Reserved palettes for future apps">
+              <div class="future-swatches" aria-hidden="true">
+                <span class="future-swatch future-swatch-cobalt"></span>
+                <span class="future-swatch future-swatch-terracotta"></span>
+              </div>
+              <div class="family-row-meta">
+                <div class="family-row-name">
+                  <strong>More ahead</strong>
+                </div>
+                <span class="family-row-platform">Reserved studio palettes</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="family-card-foot">
+            <span>Shared tokens</span>
+            <span>Light &amp; dark</span>
+            <span>Privacy first</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="meaning-band" aria-labelledby="meaning-heading">
+      <div class="wrap meaning-grid">
+        <div class="meaning-mark-block">
+          <div class="meaning-emblem" aria-hidden="true">
+            <img class="logo-light" src="/assets/logos/silsila-mark-ink.svg" width="48" height="48" alt="">
+            <img class="logo-dark" src="/assets/logos/silsila.svg" width="48" height="48" alt="">
+          </div>
+          <div class="meaning-word">
+            <span class="meaning-arabic" lang="ar" dir="rtl">سلسلة</span>
+            <span class="meaning-gloss">silsila · chain, series</span>
+          </div>
+        </div>
+
+        <div>
+          <h2 id="meaning-heading" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);">The meaning of Silsila</h2>
+          <p class="meaning-copy">
+            Two open links form our mark. Every app we build belongs to the same family — sharing typography, spacing, focus states, and honest feedback — without flattening them into copies of one another.
+          </p>
+          <p class="meaning-copy">
+            Silsila Labs stays in shared ink and warm cream with one amber detail connecting the family, while each app carries its own colour, navigation, and shape for the work it actually does.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="apps" class="section" aria-labelledby="apps-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>The family</p>
+          <h2 id="apps-heading">Apps</h2>
+          <p>Siblings, not reskins. Each product starts from the same foundation and adapts to the daily routine it serves.</p>
+        </div>
+
+        <div class="apps-grid">
+          <article id="qadr" class="app-card" data-brand="qadr">
+            <div class="app-card-top">
+              <div class="app-lockup-wrap">
+                <img class="app-lockup logo-light" src="/assets/logos/qadr-lockup.svg" width="106" height="40" alt="Qadr">
+                <img class="app-lockup logo-dark" src="/assets/logos/qadr-lockup-on-dark.svg" width="106" height="40" alt="Qadr">
+              </div>
+              <span class="platform-tag">Web · Android</span>
+            </div>
+
+            <h3 class="app-role">Budget Tracker</h3>
+            <p class="app-desc">
+              A clearer picture of your money. Track accounts, spending, transfers, and budgets in one ledger — review UAE bank messages on Android and check the bigger picture on the web.
+            </p>
+
+            <ul class="app-points">
+              <li>Accounts, balances, and clear AED spending summaries</li>
+              <li>Signed-in web workspace with an open sample demo</li>
+              <li>Direct Android APK with on-device bank SMS review</li>
+            </ul>
+
+            <div class="app-actions">
+              <a class="btn btn-primary" href="https://qadr.danishali.dev">
+                Visit Qadr
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </a>
+              <a class="btn btn-secondary-brand" href="https://github.com/silsilalabs/qadr-budget-tracker">
+                <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .6 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5 4-1.4 6.8-5.2 6.8-9.7C22 6.6 17.5 2 12 2z"/></svg>
+                Source on GitHub
+              </a>
+            </div>
+          </article>
+
+          <article id="sabr" class="app-card" data-brand="sabr">
+            <div class="app-card-top">
+              <div class="app-lockup-wrap">
+                <img class="app-lockup logo-light" src="/assets/logos/sabr-lockup.svg" width="106" height="40" alt="Sabr">
+                <img class="app-lockup logo-dark" src="/assets/logos/sabr-lockup-on-dark.svg" width="106" height="40" alt="Sabr">
+              </div>
+              <span class="platform-tag">Android</span>
+            </div>
+
+            <h3 class="app-role">Health Tracker</h3>
+            <p class="app-desc">
+              Take your medicines on time, and know that you did. Flexible schedules, reliable reminders, refill alerts, health readings, and fair streaks — free, open source, and kept on your phone.
+            </p>
+
+            <ul class="app-points">
+              <li>Schedules for everyday routines, Ramadan, and travel</li>
+              <li>Taken, Snooze, and Skip actions straight from the reminder</li>
+              <li>No account required — your health data stays on your device</li>
+            </ul>
+
+            <div class="app-actions">
+              <a class="btn btn-primary" href="https://sabr.danishali.dev">
+                Visit Sabr
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </a>
+              <a class="btn btn-secondary-brand" href="https://github.com/silsilalabs/sabr-health-tracker">
+                <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .6 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5 4-1.4 6.8-5.2 6.8-9.7C22 6.6 17.5 2 12 2z"/></svg>
+                Source on GitHub
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="principles" class="section principles-section" aria-labelledby="principles-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Design philosophy</p>
+          <h2 id="principles-heading">How we build</h2>
+          <p>A shared craft underneath every screen, so learning one Silsila app makes the next feel immediately familiar.</p>
+        </div>
+
+        <div class="principles-grid">
+          <div class="principle">
+            <span class="principle-num num">01</span>
+            <h3>Siblings, not reskins</h3>
+            <p>
+              Typography, spacing, touch targets, and feedback patterns come from one shared system. Each app's own content decides its colour palette, navigation, and layout.
+            </p>
+          </div>
+
+          <div class="principle">
+            <span class="principle-num num">02</span>
+            <h3>Private by default</h3>
+            <p>
+              No ads, no trackers, and no selling your data. Apps that sync keep separate databases per product; apps like Sabr need no account and keep everything on your phone.
+            </p>
+          </div>
+
+          <div class="principle">
+            <span class="principle-num num">03</span>
+            <h3>Legible and calm</h3>
+            <p>
+              High contrast in light and dark modes, tabular numbers for money and doses, full keyboard navigation, and status cues that never rely on colour alone.
+            </p>
+          </div>
+
+          <div class="principle">
+            <span class="principle-num num">04</span>
+            <h3>Honest software</h3>
+            <p>
+              Clear privacy policies, open-source code where you can inspect how things work, and plain language instead of dark patterns or bloated features.
+            </p>
+          </div>
+        </div>
+
+        <div class="system-panel" aria-labelledby="system-heading">
+          <div class="system-panel-head">
+            <h3 id="system-heading">One system, distinct identities</h3>
+            <p>Shared neutral ground with dedicated palettes as the family grows.</p>
+          </div>
+
+          <div class="palette-strip">
+            <div class="palette-chip">
+              <span class="palette-swatch palette-swatch-studio" aria-hidden="true"></span>
+              <div>
+                <span class="palette-name">Silsila Labs</span>
+                <span class="palette-meta">Ink, cream &amp; amber</span>
+              </div>
+            </div>
+
+            <div class="palette-chip" data-brand="qadr">
+              <span class="palette-swatch" aria-hidden="true"></span>
+              <div>
+                <span class="palette-name">Qadr</span>
+                <span class="palette-meta">Plum &amp; lilac</span>
+              </div>
+            </div>
+
+            <div class="palette-chip" data-brand="sabr">
+              <span class="palette-swatch" aria-hidden="true"></span>
+              <div>
+                <span class="palette-name">Sabr</span>
+                <span class="palette-meta">Teal &amp; mint</span>
+              </div>
+            </div>
+
+            <div class="palette-chip" data-brand="future-cobalt">
+              <span class="palette-swatch" aria-hidden="true"></span>
+              <div>
+                <span class="palette-name">Cobalt</span>
+                <span class="palette-meta num">Reserved · 03</span>
+              </div>
+            </div>
+
+            <div class="palette-chip" data-brand="future-terracotta">
+              <span class="palette-swatch" aria-hidden="true"></span>
+              <div>
+                <span class="palette-name">Terracotta</span>
+                <span class="palette-meta num">Reserved · 04</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-band" aria-labelledby="contact-heading">
+      <div class="wrap contact-grid">
+        <div>
+          <h2 id="contact-heading">Questions or feedback?</h2>
+          <p>Reach out by email or explore the public repositories on GitHub. Privacy and data requests can be sent anytime.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:hello@silsilalabs.com">hello@silsilalabs.com</a>
+          <a class="btn" href="/privacy/">Privacy policy</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <a class="footer-brand" href="/" aria-label="Silsila Labs — Home">
+          <img class="logo-light" src="/assets/logos/silsila-lockup.svg" width="105" height="28" alt="Silsila Labs">
+          <img class="logo-dark" src="/assets/logos/silsila-lockup-on-dark.svg" width="105" height="28" alt="Silsila Labs">
+        </a>
+
+        <div class="footer-links">
+          <a href="#apps">Apps</a>
+          <a href="#principles">Philosophy</a>
+          <a href="/privacy/">Privacy policy</a>
+          <a href="https://github.com/silsilalabs">GitHub</a>
+          <a href="mailto:hello@silsilalabs.com">hello@silsilalabs.com</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Silsila Labs · Independent studio in the UAE.</p>
+        <p>This site sets no cookies and runs no analytics.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/main.js" defer></script>
 </body>
 </html>
