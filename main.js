@@ -7,15 +7,45 @@
     return THEMES.indexOf(t) === -1 ? "light" : t;
   }
 
-  // Elements that set their own data-theme (the library preview) follow the page.
+  // A segmented control is a radio group: one checked button, arrow keys move.
+  function setChecked(group, btn) {
+    group.querySelectorAll(".sl-segmented__btn").forEach(function (b) {
+      var on = b === btn;
+      b.setAttribute("aria-checked", String(on));
+      b.tabIndex = on ? 0 : -1;
+    });
+  }
+
+  document.querySelectorAll('.sl-segmented[role="radiogroup"]').forEach(function (group) {
+    group.addEventListener("keydown", function (event) {
+      var keys = ["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "Home", "End"];
+      if (keys.indexOf(event.key) === -1) return;
+      var buttons = Array.prototype.slice.call(group.querySelectorAll(".sl-segmented__btn:not(:disabled)"));
+      var index = buttons.indexOf(document.activeElement);
+      if (index === -1) return;
+      var rtl = getComputedStyle(group).direction === "rtl";
+      var step = event.key === "ArrowUp" || event.key === "ArrowLeft" ? -1 : 1;
+      if (rtl && (event.key === "ArrowLeft" || event.key === "ArrowRight")) step = -step;
+      var next =
+        event.key === "Home" ? 0 :
+        event.key === "End" ? buttons.length - 1 :
+        (index + step + buttons.length) % buttons.length;
+      event.preventDefault();
+      buttons[next].focus();
+      buttons[next].click();
+    });
+  });
+
+  // Every brand element and every theme control follows the page theme.
   function syncThemed() {
     var theme = currentTheme();
-    document.querySelectorAll("[data-follow-theme]").forEach(function (el) {
+    document.querySelectorAll("[data-brand]").forEach(function (el) {
       el.dataset.theme = theme;
     });
     document.querySelectorAll("[data-theme-choice]").forEach(function (btn) {
       var on = btn.getAttribute("data-theme-choice") === theme;
-      btn.setAttribute("aria-pressed", String(on));
+      btn.setAttribute("aria-checked", String(on));
+      btn.tabIndex = on ? 0 : -1;
     });
     var meta = document.querySelector('meta[name="theme-color"][data-live]');
     if (meta) {
@@ -61,15 +91,12 @@
   // Library preview: switch the brand and the text direction.
   var preview = document.querySelector("[data-ui-preview]");
   if (preview) {
-    var brandName = document.querySelector("[data-preview-brand-name]");
+    var brandName = preview.querySelector("[data-preview-brand-name]");
     document.querySelectorAll("[data-brand-choice]").forEach(function (btn) {
       btn.addEventListener("click", function () {
-        var brand = btn.getAttribute("data-brand-choice");
-        preview.dataset.brand = brand;
-        if (brandName) brandName.textContent = btn.getAttribute("data-brand-label") || brand;
-        document.querySelectorAll("[data-brand-choice]").forEach(function (b) {
-          b.setAttribute("aria-pressed", String(b === btn));
-        });
+        preview.dataset.brand = btn.getAttribute("data-brand-choice");
+        if (brandName) brandName.textContent = btn.getAttribute("data-brand-label");
+        setChecked(btn.closest(".sl-segmented"), btn);
       });
     });
     document.querySelectorAll("[data-dir-choice]").forEach(function (btn) {
@@ -80,16 +107,22 @@
         });
         preview.setAttribute("dir", dir);
         preview.setAttribute("lang", dir === "rtl" ? "ar" : "en");
-        document.querySelectorAll("[data-dir-choice]").forEach(function (b) {
-          b.setAttribute("aria-pressed", String(b === btn));
-        });
+        setChecked(btn.closest(".sl-segmented"), btn);
       });
     });
-    // Preview switch control is a real toggle.
-    preview.querySelectorAll("[data-preview-switch]").forEach(function (sw) {
-      sw.addEventListener("click", function () {
-        var on = sw.getAttribute("aria-checked") !== "true";
-        sw.setAttribute("aria-checked", String(on));
+
+    // The preview switch is a real checkbox, styled as the library's Switch.
+    preview.querySelectorAll("[data-preview-switch]").forEach(function (input) {
+      var choice = input.closest(".sl-choice");
+      input.addEventListener("change", function () {
+        if (input.checked) choice.dataset.selected = "true";
+        else delete choice.dataset.selected;
+      });
+      input.addEventListener("focus", function () {
+        if (input.matches(":focus-visible")) choice.dataset.focusVisible = "true";
+      });
+      input.addEventListener("blur", function () {
+        delete choice.dataset.focusVisible;
       });
     });
   }
