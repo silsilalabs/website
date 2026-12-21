@@ -1156,3 +1156,12 @@ a.family-row:hover .family-row-arrow {
 .theme-switch .sl-segmented__btn {
   padding-inline: var(--sl-space-2);
 }
+
+/*
+ * App icons drawn with an icon child (Khabar has no mark yet): keep the
+ * stroke the same cream the image marks use. The library colours it with
+ * --sl-on-primary, which turns dark in dark and black themes.
+ */
+.sl-app-icon > .sl-icon {
+  color: #FDF8F0;
+}
