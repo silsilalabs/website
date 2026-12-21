@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Silsila Labs — Small, careful apps for everyday life</title>
-  <meta name="description" content="Silsila Labs is an independent studio building a family of small, careful apps — including Qadr Budget Tracker and Sabr Health Tracker — on one shared design foundation.">
+  <meta name="description" content="Silsila Labs is an independent studio building a family of small, careful apps, including Sifr Budget Tracker, Zewar Jewellery Portfolio, Sabr Health Tracker and Khabar, on one shared design system, @silsilalabs/ui.">
   <meta name="theme-color" content="#FBF7F1" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#17131A" media="(prefers-color-scheme: dark)">
   <meta property="og:title" content="Silsila Labs">
-  <meta property="og:description" content="Small, careful apps for everyday life. Home of Qadr Budget Tracker and Sabr Health Tracker.">
+  <meta property="og:description" content="Small, careful apps for everyday life. Home of Sifr, Zewar, Sabr and Khabar, built on one shared design system.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.silsilalabs.com/">
   <meta property="og:site_name" content="Silsila Labs">
@@ -32,20 +32,24 @@
       <div class="header-actions">
         <nav class="site-nav" aria-label="Primary">
           <a href="#apps">Apps</a>
-          <a href="#principles" data-nav-secondary>Philosophy</a>
-          <a href="/privacy/">Privacy</a>
+          <a href="#design-system" data-nav-secondary>Design system</a>
+          <a href="/privacy/" data-nav-secondary>Privacy</a>
         </nav>
 
-        <button type="button" class="theme-toggle" id="theme-toggle" data-theme-toggle aria-label="Switch theme" aria-pressed="false">
-          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
-          </svg>
-          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"/>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
-          </svg>
-          <span class="theme-toggle-text" data-theme-label>Dark</span>
-        </button>
+        <div class="theme-switch" role="group" aria-label="Theme">
+          <button type="button" data-theme-choice="light" aria-pressed="false" title="Light theme">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            <span class="visually-hidden">Light</span>
+          </button>
+          <button type="button" data-theme-choice="dark" aria-pressed="false" title="Dark theme">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+            <span class="visually-hidden">Dark</span>
+          </button>
+          <button type="button" data-theme-choice="black" aria-pressed="false" title="Black theme, for OLED screens">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path class="icon-solid" d="M12 3a9 9 0 0 1 0 18Z"/></svg>
+            <span class="visually-hidden">Black</span>
+          </button>
+        </div>
       </div>
     </div>
   </header>
@@ -57,14 +61,14 @@
           <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Independent app studio</p>
           <h1>Small, careful apps for everyday life.</h1>
           <p class="hero-lead">
-            Silsila Labs builds a family of focused tools on one shared design foundation — calm interfaces, clear boundaries around your data, and software that stays out of your way.
+            Silsila Labs builds a family of focused tools on one shared design system: calm interfaces, clear boundaries around your data, and software that stays out of your way.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#apps">
               Explore the apps
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </a>
-            <a class="btn" href="#principles">How we design</a>
+            <a class="btn" href="#design-system">See the design system</a>
           </div>
         </div>
 
@@ -73,23 +77,33 @@
             <img class="family-studio-mark" src="/assets/logos/silsila.svg" width="44" height="44" alt="Silsila Labs studio mark">
             <div>
               <div class="family-card-title">Silsila Labs</div>
-              <div class="family-card-sub">Shared design foundation</div>
+              <div class="family-card-sub">Four apps, one design system</div>
             </div>
           </div>
 
           <div class="family-chain">
-            <a class="family-row" href="#qadr" data-brand="qadr">
-              <img class="family-row-mark" src="/assets/logos/qadr.svg" width="40" height="40" alt="">
+            <a class="family-row" href="#sifr" data-brand="sifr">
+              <img class="family-row-mark" src="/assets/logos/sifr.svg" width="40" height="40" alt="">
               <div class="family-row-meta">
                 <div class="family-row-name">
-                  <strong>Qadr</strong>
+                  <strong>Sifr</strong>
                   <span class="family-row-role">Budget Tracker</span>
                 </div>
-                <span class="family-row-platform">Web · Android</span>
+                <span class="family-row-platform">Web · Android beta</span>
               </div>
               <svg class="family-row-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
             </a>
-
+            <a class="family-row" href="#zewar" data-brand="zewar">
+              <img class="family-row-mark" src="/assets/logos/zewar.svg" width="40" height="40" alt="">
+              <div class="family-row-meta">
+                <div class="family-row-name">
+                  <strong>Zewar</strong>
+                  <span class="family-row-role">Jewellery Portfolio</span>
+                </div>
+                <span class="family-row-platform">Web</span>
+              </div>
+              <svg class="family-row-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+            </a>
             <a class="family-row" href="#sabr" data-brand="sabr">
               <img class="family-row-mark" src="/assets/logos/sabr.svg" width="40" height="40" alt="">
               <div class="family-row-meta">
@@ -101,25 +115,23 @@
               </div>
               <svg class="family-row-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
             </a>
-
-            <div class="family-row family-row-future" aria-label="Reserved palettes for future apps">
-              <div class="future-swatches" aria-hidden="true">
-                <span class="future-swatch future-swatch-cobalt"></span>
-                <span class="future-swatch future-swatch-terracotta"></span>
-              </div>
+            <a class="family-row" href="#khabar" data-brand="khabar">
+              <span class="family-row-mark app-tile" aria-hidden="true"><svg viewBox="0 0 24 24"><rect width="20" height="15" x="2" y="7" rx="2"/><path d="M17 2l-5 5-5-5"/></svg></span>
               <div class="family-row-meta">
                 <div class="family-row-name">
-                  <strong>More ahead</strong>
+                  <strong>Khabar</strong>
+                  <span class="family-row-role">Media Portal</span>
                 </div>
-                <span class="family-row-platform">Reserved studio palettes</span>
+                <span class="family-row-platform">Web · Homelab · In development</span>
               </div>
-            </div>
+              <svg class="family-row-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+            </a>
           </div>
 
           <div class="family-card-foot">
-            <span>Shared tokens</span>
-            <span>Light &amp; dark</span>
-            <span>Privacy first</span>
+            <span>@silsilalabs/ui</span>
+            <span>Light, dark &amp; black</span>
+            <span>English &amp; Arabic</span>
           </div>
         </aside>
       </div>
@@ -139,12 +151,12 @@
         </div>
 
         <div>
-          <h2 id="meaning-heading" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);">The meaning of Silsila</h2>
+          <h2 id="meaning-heading" class="visually-hidden">The meaning of Silsila</h2>
           <p class="meaning-copy">
-            Two open links form our mark. Every app we build belongs to the same family — sharing typography, spacing, focus states, and honest feedback — without flattening them into copies of one another.
+            Two open links form our mark. Every app we build belongs to the same family, sharing typography, spacing, focus states and honest feedback, without flattening them into copies of one another.
           </p>
           <p class="meaning-copy">
-            Silsila Labs stays in shared ink and warm cream with one amber detail connecting the family, while each app carries its own colour, navigation, and shape for the work it actually does.
+            Silsila Labs stays in shared ink and warm cream with one amber detail connecting the family, while each app carries its own colour, navigation and shape for the work it actually does.
           </p>
         </div>
       </div>
@@ -159,32 +171,74 @@
         </div>
 
         <div class="apps-grid">
-          <article id="qadr" class="app-card" data-brand="qadr">
+          <article id="sifr" class="app-card" data-brand="sifr">
             <div class="app-card-top">
-              <div class="app-lockup-wrap">
-                <img class="app-lockup logo-light" src="/assets/logos/qadr-lockup.svg" width="106" height="40" alt="Qadr">
-                <img class="app-lockup logo-dark" src="/assets/logos/qadr-lockup-on-dark.svg" width="106" height="40" alt="Qadr">
+              <div class="app-ident">
+                <img class="app-mark" src="/assets/logos/sifr.svg" width="40" height="40" alt="">
+                <div>
+                  <span class="app-name">Sifr</span>
+                  <span class="app-name-ar" lang="ar" dir="rtl">صفر</span>
+                </div>
               </div>
-              <span class="platform-tag">Web · Android</span>
+              <div class="app-tags">
+                <span class="platform-tag">Web · Android beta</span>
+              </div>
             </div>
 
             <h3 class="app-role">Budget Tracker</h3>
             <p class="app-desc">
-              A clearer picture of your money. Track accounts, spending, transfers, and budgets in one ledger — review UAE bank messages on Android and check the bigger picture on the web.
+              A clearer picture of your money. Track accounts, spending, transfers and budgets in one ledger, share a budget with your household, and see where every dirham went.
             </p>
 
             <ul class="app-points">
-              <li>Accounts, balances, and clear AED spending summaries</li>
-              <li>Signed-in web workspace with an open sample demo</li>
-              <li>Direct Android APK with on-device bank SMS review</li>
+              <li>Accounts, budgets and recurring bills, with spending summaries</li>
+              <li>Household budgets you share, with settle-up between members</li>
+              <li>Android app in closed testing on Google Play, with on-device bank SMS review</li>
             </ul>
 
             <div class="app-actions">
-              <a class="btn btn-primary" href="https://qadr.danishali.dev">
-                Visit Qadr
+              <a class="btn btn-primary" href="https://sifr.silsilalabs.com">
+                Visit Sifr
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
               </a>
-              <a class="btn btn-secondary-brand" href="https://github.com/silsilalabs/qadr-budget-tracker">
+              <a class="btn btn-secondary-brand" href="https://github.com/silsilalabs/sifr-budget-tracker">
+                <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .6 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5 4-1.4 6.8-5.2 6.8-9.7C22 6.6 17.5 2 12 2z"/></svg>
+                Source on GitHub
+              </a>
+            </div>
+          </article>
+
+          <article id="zewar" class="app-card" data-brand="zewar">
+            <div class="app-card-top">
+              <div class="app-ident">
+                <img class="app-mark" src="/assets/logos/zewar.svg" width="40" height="40" alt="">
+                <div>
+                  <span class="app-name">Zewar</span>
+                  <span class="app-name-ar" lang="ar" dir="rtl">زیور</span>
+                </div>
+              </div>
+              <div class="app-tags">
+                <span class="platform-tag">Web</span>
+              </div>
+            </div>
+
+            <h3 class="app-role">Jewellery Portfolio</h3>
+            <p class="app-desc">
+              Your gold, weighed against what you paid. Keep a record of every piece of gold, silver, platinum and palladium, and see what your collection is worth today.
+            </p>
+
+            <ul class="app-points">
+              <li>Pieces, coins and bars with purity, weight, price paid and photos</li>
+              <li>Live AED rates per gram, or the rate your jeweller quotes</li>
+              <li>A zakat estimate, and an optional link into Sifr’s net worth</li>
+            </ul>
+
+            <div class="app-actions">
+              <a class="btn btn-primary" href="https://zewar.silsilalabs.com">
+                Visit Zewar
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </a>
+              <a class="btn btn-secondary-brand" href="https://github.com/silsilalabs/zewar-jewelery">
                 <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .6 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5 4-1.4 6.8-5.2 6.8-9.7C22 6.6 17.5 2 12 2z"/></svg>
                 Source on GitHub
               </a>
@@ -193,26 +247,31 @@
 
           <article id="sabr" class="app-card" data-brand="sabr">
             <div class="app-card-top">
-              <div class="app-lockup-wrap">
-                <img class="app-lockup logo-light" src="/assets/logos/sabr-lockup.svg" width="106" height="40" alt="Sabr">
-                <img class="app-lockup logo-dark" src="/assets/logos/sabr-lockup-on-dark.svg" width="106" height="40" alt="Sabr">
+              <div class="app-ident">
+                <img class="app-mark" src="/assets/logos/sabr.svg" width="40" height="40" alt="">
+                <div>
+                  <span class="app-name">Sabr</span>
+                  <span class="app-name-ar" lang="ar" dir="rtl">صبر</span>
+                </div>
               </div>
-              <span class="platform-tag">Android</span>
+              <div class="app-tags">
+                <span class="platform-tag">Android</span>
+              </div>
             </div>
 
             <h3 class="app-role">Health Tracker</h3>
             <p class="app-desc">
-              Take your medicines on time, and know that you did. Flexible schedules, reliable reminders, refill alerts, health readings, and fair streaks — free, open source, and kept on your phone.
+              Take your medicines on time, and know that you did. Flexible schedules, reliable reminders, refill alerts, health readings and fair streaks, free, open source and kept on your phone.
             </p>
 
             <ul class="app-points">
-              <li>Schedules for everyday routines, Ramadan, and travel</li>
-              <li>Taken, Snooze, and Skip actions straight from the reminder</li>
-              <li>No account required — your health data stays on your device</li>
+              <li>Schedules for everyday routines, Ramadan and travel</li>
+              <li>Taken, Snooze and Skip straight from the reminder</li>
+              <li>No account needed, and your health data stays on your device</li>
             </ul>
 
             <div class="app-actions">
-              <a class="btn btn-primary" href="https://sabr.danishali.dev">
+              <a class="btn btn-primary" href="https://sabr.silsilalabs.com">
                 Visit Sabr
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
               </a>
@@ -222,6 +281,153 @@
               </a>
             </div>
           </article>
+
+          <article id="khabar" class="app-card" data-brand="khabar">
+            <div class="app-card-top">
+              <div class="app-ident">
+                <span class="app-mark app-tile" aria-hidden="true"><svg viewBox="0 0 24 24"><rect width="20" height="15" x="2" y="7" rx="2"/><path d="M17 2l-5 5-5-5"/></svg></span>
+                <div>
+                  <span class="app-name">Khabar</span>
+                  <span class="app-name-ar" lang="ar" dir="rtl">خبر</span>
+                </div>
+              </div>
+              <div class="app-tags">
+                <span class="platform-tag">Web · Homelab</span>
+                <span class="status-tag">In development</span>
+              </div>
+            </div>
+
+            <h3 class="app-role">Media Portal</h3>
+            <p class="app-desc">
+              The front door for people who use the Ghar Jellyfin server: see whether services are up, follow media requests, find what’s new and get recommendations.
+            </p>
+
+            <ul class="app-points">
+              <li>Service status, requests and new arrivals in one place</li>
+              <li>Runs on the homelab, so keys and internal addresses never reach the browser</li>
+              <li>Published as a Docker image for amd64 and arm64</li>
+            </ul>
+
+            <div class="app-actions">
+              <a class="btn btn-primary" href="https://github.com/silsilalabs/khabar-media-tracker">
+                <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .6 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5 4-1.4 6.8-5.2 6.8-9.7C22 6.6 17.5 2 12 2z"/></svg>
+                Source on GitHub
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="design-system" class="section ds-section" aria-labelledby="ds-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Design system</p>
+          <h2 id="ds-heading">One library under every app</h2>
+          <p>Every Silsila app now builds from <code class="inline-code">@silsilalabs/ui</code>, an open package on npm with the components, tokens, messages and logos. Change it once and each app picks it up.</p>
+        </div>
+
+        <div class="ds-grid">
+          <div class="ds-copy">
+            <dl class="ds-stats">
+              <div><dt>Components</dt><dd class="num">60</dd></div>
+              <div><dt>App brands</dt><dd class="num">4</dd></div>
+              <div><dt>Themes</dt><dd class="num">3</dd></div>
+              <div><dt>Languages</dt><dd class="num">2</dd></div>
+            </dl>
+
+            <ul class="ds-points">
+              <li><strong>React 19 components on React Aria.</strong> Buttons, forms, MoneyField, PeriodPicker, Table, AppShell, BottomNav and more, each accessible from the start.</li>
+              <li><strong>One stylesheet in cascade layers.</strong> An app imports it once, and its own CSS always wins without <code class="inline-code">!important</code>.</li>
+              <li><strong>A brand for each app.</strong> Sifr, Zewar, Khabar and Sabr each have light, dark and black (OLED) themes.</li>
+              <li><strong>English and Arabic.</strong> System messages in both languages, with right-to-left layout built in.</li>
+            </ul>
+
+            <div class="ds-install">
+              <span class="ds-install-label">Install the current beta</span>
+              <pre><code>npm install @silsilalabs/ui@beta lucide-react</code></pre>
+            </div>
+
+            <div class="app-actions">
+              <a class="btn btn-primary" href="https://www.npmjs.com/package/@silsilalabs/ui">
+                View on npm
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+              </a>
+              <a class="btn" href="https://github.com/silsilalabs/ui">
+                <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .6 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5 4-1.4 6.8-5.2 6.8-9.7C22 6.6 17.5 2 12 2z"/></svg>
+                Source on GitHub
+              </a>
+            </div>
+          </div>
+
+          <div class="ds-demo">
+            <div class="ds-controls">
+              <div class="ds-control">
+                <span class="ds-control-label" id="brand-label">Brand</span>
+                <div class="chip-row" role="group" aria-labelledby="brand-label">
+                  <button type="button" class="chip" data-brand-choice="sifr" data-brand-label="Sifr" aria-pressed="true"><span class="chip-dot" data-brand="sifr" aria-hidden="true"></span>Sifr</button>
+                  <button type="button" class="chip" data-brand-choice="zewar" data-brand-label="Zewar" aria-pressed="false"><span class="chip-dot" data-brand="zewar" aria-hidden="true"></span>Zewar</button>
+                  <button type="button" class="chip" data-brand-choice="khabar" data-brand-label="Khabar" aria-pressed="false"><span class="chip-dot" data-brand="khabar" aria-hidden="true"></span>Khabar</button>
+                  <button type="button" class="chip" data-brand-choice="sabr" data-brand-label="Sabr" aria-pressed="false"><span class="chip-dot" data-brand="sabr" aria-hidden="true"></span>Sabr</button>
+                </div>
+              </div>
+              <div class="ds-control">
+                <span class="ds-control-label" id="theme-label">Theme</span>
+                <div class="chip-row" role="group" aria-labelledby="theme-label">
+                  <button type="button" class="chip" data-theme-choice="light" aria-pressed="false">Light</button>
+                  <button type="button" class="chip" data-theme-choice="dark" aria-pressed="false">Dark</button>
+                  <button type="button" class="chip" data-theme-choice="black" aria-pressed="false">Black</button>
+                </div>
+              </div>
+              <div class="ds-control">
+                <span class="ds-control-label" id="dir-label">Language</span>
+                <div class="chip-row" role="group" aria-labelledby="dir-label">
+                  <button type="button" class="chip" data-dir-choice="ltr" aria-pressed="true">English</button>
+                  <button type="button" class="chip" data-dir-choice="rtl" aria-pressed="false" lang="ar">العربية</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="ui-preview" data-ui-preview data-brand="sifr" data-follow-theme dir="ltr" lang="en" aria-label="Preview of the design system" role="region">
+              <div class="pv-topbar">
+                <span class="pv-app" data-preview-brand-name>Sifr</span>
+                <span class="pv-badge" data-i18n-en="Beta" data-i18n-ar="تجريبي">Beta</span>
+              </div>
+
+              <div class="pv-stat">
+                <span class="pv-stat-label" data-i18n-en="This month" data-i18n-ar="هذا الشهر">This month</span>
+                <span class="pv-stat-value num" data-i18n-en="AED 4,280.50" data-i18n-ar="4,280.50 د.إ">AED 4,280.50</span>
+                <div class="pv-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="71" aria-label="Budget used"><span style="inline-size:71%"></span></div>
+                <span class="pv-stat-sub" data-i18n-en="71% of a AED 6,000 budget" data-i18n-ar="71% من ميزانية 6,000 د.إ">71% of a AED 6,000 budget</span>
+              </div>
+
+              <ul class="pv-list">
+                <li>
+                  <span class="pv-list-icon" aria-hidden="true"></span>
+                  <span class="pv-list-text"><strong data-i18n-en="Groceries" data-i18n-ar="البقالة">Groceries</strong><span data-i18n-en="Today" data-i18n-ar="اليوم">Today</span></span>
+                  <span class="pv-amount num" data-i18n-en="−312.00" data-i18n-ar="−312.00">−312.00</span>
+                </li>
+                <li>
+                  <span class="pv-list-icon" aria-hidden="true"></span>
+                  <span class="pv-list-text"><strong data-i18n-en="Salary" data-i18n-ar="الراتب">Salary</strong><span data-i18n-en="1 December" data-i18n-ar="1 ديسمبر">1 December</span></span>
+                  <span class="pv-amount pv-amount-in num" data-i18n-en="+18,500.00" data-i18n-ar="+18,500.00">+18,500.00</span>
+                </li>
+              </ul>
+
+              <div class="pv-switch-row">
+                <span id="pv-switch-label" data-i18n-en="Remind me before bills are due" data-i18n-ar="ذكّرني قبل موعد الفواتير">Remind me before bills are due</span>
+                <button type="button" class="pv-switch" role="switch" aria-checked="true" aria-labelledby="pv-switch-label" data-preview-switch><span></span></button>
+              </div>
+
+              <p class="pv-message" data-i18n-en="Saved. Your budget is up to date." data-i18n-ar="تم الحفظ. ميزانيتك محدّثة.">Saved. Your budget is up to date.</p>
+
+              <div class="pv-actions">
+                <button type="button" class="pv-btn pv-btn-primary" data-i18n-en="Add transaction" data-i18n-ar="إضافة معاملة">Add transaction</button>
+                <button type="button" class="pv-btn" data-i18n-en="Cancel" data-i18n-ar="إلغاء">Cancel</button>
+              </div>
+            </div>
+            <p class="ds-demo-note">A preview drawn with the package&rsquo;s tokens. The React components themselves live in the apps.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -239,7 +445,7 @@
             <span class="principle-num num">01</span>
             <h3>Siblings, not reskins</h3>
             <p>
-              Typography, spacing, touch targets, and feedback patterns come from one shared system. Each app's own content decides its colour palette, navigation, and layout.
+              Typography, spacing, touch targets, motion and feedback come from one shared package. Each app&rsquo;s own content decides its colour, navigation and layout.
             </p>
           </div>
 
@@ -247,7 +453,7 @@
             <span class="principle-num num">02</span>
             <h3>Private by default</h3>
             <p>
-              No ads, no trackers, and no selling your data. Apps that sync keep separate databases per product; apps like Sabr need no account and keep everything on your phone.
+              No ads, no trackers, and no selling your data. Apps that sync keep a separate database for each product, and Sabr needs no account and keeps everything on your phone.
             </p>
           </div>
 
@@ -255,7 +461,7 @@
             <span class="principle-num num">03</span>
             <h3>Legible and calm</h3>
             <p>
-              High contrast in light and dark modes, tabular numbers for money and doses, full keyboard navigation, and status cues that never rely on colour alone.
+              High contrast in light, dark and black themes, tabular numbers for money and doses, full keyboard navigation, and status cues that never rely on colour alone.
             </p>
           </div>
 
@@ -271,7 +477,7 @@
         <div class="system-panel" aria-labelledby="system-heading">
           <div class="system-panel-head">
             <h3 id="system-heading">One system, distinct identities</h3>
-            <p>Shared neutral ground with dedicated palettes as the family grows.</p>
+            <p>Shared neutral ground, with a palette of its own for each app.</p>
           </div>
 
           <div class="palette-strip">
@@ -283,11 +489,27 @@
               </div>
             </div>
 
-            <div class="palette-chip" data-brand="qadr">
+            <div class="palette-chip" data-brand="sifr">
               <span class="palette-swatch" aria-hidden="true"></span>
               <div>
-                <span class="palette-name">Qadr</span>
+                <span class="palette-name">Sifr</span>
                 <span class="palette-meta">Plum &amp; lilac</span>
+              </div>
+            </div>
+
+            <div class="palette-chip" data-brand="zewar">
+              <span class="palette-swatch" aria-hidden="true"></span>
+              <div>
+                <span class="palette-name">Zewar</span>
+                <span class="palette-meta">Navy &amp; ice blue</span>
+              </div>
+            </div>
+
+            <div class="palette-chip" data-brand="khabar">
+              <span class="palette-swatch" aria-hidden="true"></span>
+              <div>
+                <span class="palette-name">Khabar</span>
+                <span class="palette-meta">Wine &amp; rose</span>
               </div>
             </div>
 
@@ -296,22 +518,6 @@
               <div>
                 <span class="palette-name">Sabr</span>
                 <span class="palette-meta">Teal &amp; mint</span>
-              </div>
-            </div>
-
-            <div class="palette-chip" data-brand="future-cobalt">
-              <span class="palette-swatch" aria-hidden="true"></span>
-              <div>
-                <span class="palette-name">Cobalt</span>
-                <span class="palette-meta num">Reserved · 03</span>
-              </div>
-            </div>
-
-            <div class="palette-chip" data-brand="future-terracotta">
-              <span class="palette-swatch" aria-hidden="true"></span>
-              <div>
-                <span class="palette-name">Terracotta</span>
-                <span class="palette-meta num">Reserved · 04</span>
               </div>
             </div>
           </div>
@@ -343,9 +549,11 @@
 
         <div class="footer-links">
           <a href="#apps">Apps</a>
+          <a href="#design-system">Design system</a>
           <a href="#principles">Philosophy</a>
           <a href="/privacy/">Privacy policy</a>
           <a href="https://github.com/silsilalabs">GitHub</a>
+          <a href="https://www.npmjs.com/package/@silsilalabs/ui">npm</a>
           <a href="mailto:hello@silsilalabs.com">hello@silsilalabs.com</a>
         </div>
       </div>
