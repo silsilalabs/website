@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy policy · Silsila Labs</title>
-  <meta name="description" content="How Silsila Labs handles your data across Qadr, Sabr, and silsilalabs.com.">
+  <meta name="description" content="How Silsila Labs handles your data across Sifr, Sabr, and silsilalabs.com.">
   <meta name="theme-color" content="#FBF7F1" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#17131A" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://www.silsilalabs.com/privacy/">
@@ -27,20 +27,24 @@
       <div class="header-actions">
         <nav class="site-nav" aria-label="Primary">
           <a href="/#apps">Apps</a>
-          <a href="/#principles" data-nav-secondary>Philosophy</a>
-          <a href="/privacy/" aria-current="page">Privacy</a>
+          <a href="/#design-system" data-nav-secondary>Design system</a>
+          <a href="/privacy/" aria-current="page" data-nav-secondary>Privacy</a>
         </nav>
 
-        <button type="button" class="theme-toggle" id="theme-toggle" data-theme-toggle aria-label="Switch theme" aria-pressed="false">
-          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
-          </svg>
-          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"/>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
-          </svg>
-          <span class="theme-toggle-text" data-theme-label>Dark</span>
-        </button>
+        <div class="theme-switch" role="group" aria-label="Theme">
+          <button type="button" data-theme-choice="light" aria-pressed="false" title="Light theme">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            <span class="visually-hidden">Light</span>
+          </button>
+          <button type="button" data-theme-choice="dark" aria-pressed="false" title="Dark theme">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+            <span class="visually-hidden">Dark</span>
+          </button>
+          <button type="button" data-theme-choice="black" aria-pressed="false" title="Black theme, for OLED screens">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path class="icon-solid" d="M12 3a9 9 0 0 1 0 18Z"/></svg>
+            <span class="visually-hidden">Black</span>
+          </button>
+        </div>
       </div>
     </div>
   </header>
@@ -59,14 +63,14 @@
 
       <div class="prose-summary">
         <img src="/assets/logos/silsila.svg" width="32" height="32" alt="" aria-hidden="true">
-        <p>This policy covers the apps published by Silsila Labs, including Qadr and Sabr, and the website silsilalabs.com.</p>
+        <p>This policy covers the apps published by Silsila Labs, including Sifr (formerly Qadr) and Sabr, and the website silsilalabs.com.</p>
       </div>
 
       <div class="prose-body">
         <h2>What we collect</h2>
         <ul>
           <li><strong>Account details.</strong> When you sign in, including with Google, we receive your name, email address and profile picture. We use them only to create your account and show who is signed in.</li>
-          <li><strong>What you put into an app.</strong> For example budgets and transactions in Qadr, or medicines and doses in Sabr. This data belongs to you.</li>
+          <li><strong>What you put into an app.</strong> For example budgets and transactions in Sifr, or medicines and doses in Sabr. This data belongs to you.</li>
           <li><strong>Basic technical data</strong> such as error logs, used to keep the apps working.</li>
         </ul>
 
