@@ -11,7 +11,8 @@
   <link rel="icon" type="image/svg+xml" href="/assets/logos/silsila.svg">
   <link rel="manifest" href="/manifest.webmanifest">
   <script src="/theme.js"></script>
-  <link rel="stylesheet" href="/tokens.css">
+  <style>@layer site.base, sl.reset, sl.tokens, sl.components;</style>
+  <link rel="stylesheet" href="/ui/styles.css">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
@@ -20,8 +21,10 @@
   <header class="site-header">
     <div class="wrap header-row">
       <a class="brand-link" href="/" aria-label="Silsila Labs — Home">
-        <img class="brand-lockup logo-light" src="/assets/logos/silsila-lockup.svg" width="128" height="34" alt="Silsila Labs">
-        <img class="brand-lockup logo-dark" src="/assets/logos/silsila-lockup-on-dark.svg" width="128" height="34" alt="Silsila Labs">
+        <span class="sl-logo sl-logo--lockup sl-logo--md">
+          <img class="sl-logo__img logo-light" src="/assets/logos/silsila-lockup.svg" width="128" height="34" alt="Silsila Labs" decoding="async">
+          <img class="sl-logo__img logo-dark" src="/assets/logos/silsila-lockup-on-dark.svg" width="128" height="34" alt="Silsila Labs" decoding="async">
+        </span>
       </a>
 
       <div class="header-actions">
@@ -31,18 +34,18 @@
           <a href="/privacy/" aria-current="page" data-nav-secondary>Privacy</a>
         </nav>
 
-        <div class="theme-switch" role="group" aria-label="Theme">
-          <button type="button" data-theme-choice="light" aria-pressed="false" title="Light theme">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-            <span class="visually-hidden">Light</span>
+        <div class="sl-segmented theme-switch" role="radiogroup" aria-label="Theme">
+          <button type="button" class="sl-segmented__btn" role="radio" aria-checked="false" tabindex="0" data-theme-choice="light" title="Light theme">
+            <span class="sl-icon sl-icon--md" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></span>
+            <span class="sl-visually-hidden">Light</span>
           </button>
-          <button type="button" data-theme-choice="dark" aria-pressed="false" title="Dark theme">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
-            <span class="visually-hidden">Dark</span>
+          <button type="button" class="sl-segmented__btn" role="radio" aria-checked="false" tabindex="-1" data-theme-choice="dark" title="Dark theme">
+            <span class="sl-icon sl-icon--md" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></span>
+            <span class="sl-visually-hidden">Dark</span>
           </button>
-          <button type="button" data-theme-choice="black" aria-pressed="false" title="Black theme, for OLED screens">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path class="icon-solid" d="M12 3a9 9 0 0 1 0 18Z"/></svg>
-            <span class="visually-hidden">Black</span>
+          <button type="button" class="sl-segmented__btn" role="radio" aria-checked="false" tabindex="-1" data-theme-choice="black" title="Black theme, for OLED screens">
+            <span class="sl-icon sl-icon--md" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="9"/><path fill="currentColor" stroke="none" d="M12 3a9 9 0 0 1 0 18Z"/></svg></span>
+            <span class="sl-visually-hidden">Black</span>
           </button>
         </div>
       </div>
@@ -51,8 +54,8 @@
 
   <main id="main" class="prose-page">
     <div class="wrap prose-wrap">
-      <a class="back-link" href="/">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      <a class="sl-link sl-link--muted sl-link--underline-hover back-link" href="/">
+        <span class="sl-icon sl-icon--sm sl-icon--flip-rtl" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span>
         Back to Silsila Labs
       </a>
 
@@ -61,8 +64,8 @@
         <p class="prose-updated">Last updated 7 December 2026</p>
       </div>
 
-      <div class="prose-summary">
-        <img src="/assets/logos/silsila.svg" width="32" height="32" alt="" aria-hidden="true">
+      <div class="sl-card prose-summary">
+        <span class="sl-app-icon sl-app-icon--sm" aria-hidden="true"><img class="sl-app-icon__img" src="/assets/logos/silsila.svg" alt="" decoding="async"></span>
         <p>This policy covers the apps published by Silsila Labs, including Sifr (formerly Qadr) and Sabr, and the website silsilalabs.com.</p>
       </div>
 
@@ -102,15 +105,17 @@
     <div class="wrap">
       <div class="footer-top">
         <a class="footer-brand" href="/" aria-label="Silsila Labs — Home">
-          <img class="logo-light" src="/assets/logos/silsila-lockup.svg" width="105" height="28" alt="Silsila Labs">
-          <img class="logo-dark" src="/assets/logos/silsila-lockup-on-dark.svg" width="105" height="28" alt="Silsila Labs">
+          <span class="sl-logo sl-logo--lockup sl-logo--sm">
+            <img class="sl-logo__img logo-light" src="/assets/logos/silsila-lockup.svg" width="105" height="28" alt="Silsila Labs" decoding="async">
+            <img class="sl-logo__img logo-dark" src="/assets/logos/silsila-lockup-on-dark.svg" width="105" height="28" alt="Silsila Labs" decoding="async">
+          </span>
         </a>
 
         <div class="footer-links">
-          <a href="/">Home</a>
-          <a href="/#apps">Apps</a>
-          <a href="https://github.com/silsilalabs">GitHub</a>
-          <a href="mailto:privacy@silsilalabs.com">privacy@silsilalabs.com</a>
+          <a class="sl-link sl-link--muted sl-link--underline-hover" href="/">Home</a>
+          <a class="sl-link sl-link--muted sl-link--underline-hover" href="/#apps">Apps</a>
+          <a class="sl-link sl-link--muted sl-link--underline-hover" href="https://github.com/silsilalabs">GitHub</a>
+          <a class="sl-link sl-link--muted sl-link--underline-hover" href="mailto:privacy@silsilalabs.com">privacy@silsilalabs.com</a>
         </div>
       </div>
 

@@ -16,7 +16,8 @@
   <link rel="icon" type="image/svg+xml" href="/assets/logos/silsila.svg">
   <link rel="manifest" href="/manifest.webmanifest">
   <script src="/theme.js"></script>
-  <link rel="stylesheet" href="/tokens.css">
+  <style>@layer site.base, sl.reset, sl.tokens, sl.components;</style>
+  <link rel="stylesheet" href="/ui/styles.css">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
@@ -25,8 +26,10 @@
   <header class="site-header">
     <div class="wrap header-row">
       <a class="brand-link" href="/" aria-label="Silsila Labs — Home">
-        <img class="brand-lockup logo-light" src="/assets/logos/silsila-lockup.svg" width="128" height="34" alt="Silsila Labs">
-        <img class="brand-lockup logo-dark" src="/assets/logos/silsila-lockup-on-dark.svg" width="128" height="34" alt="Silsila Labs">
+        <span class="sl-logo sl-logo--lockup sl-logo--md">
+          <img class="sl-logo__img logo-light" src="/assets/logos/silsila-lockup.svg" width="128" height="34" alt="Silsila Labs" decoding="async">
+          <img class="sl-logo__img logo-dark" src="/assets/logos/silsila-lockup-on-dark.svg" width="128" height="34" alt="Silsila Labs" decoding="async">
+        </span>
       </a>
 
       <div class="header-actions">
@@ -36,18 +39,18 @@
           <a href="/privacy/" data-nav-secondary>Privacy</a>
         </nav>
 
-        <div class="theme-switch" role="group" aria-label="Theme">
-          <button type="button" data-theme-choice="light" aria-pressed="false" title="Light theme">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-            <span class="visually-hidden">Light</span>
+        <div class="sl-segmented theme-switch" role="radiogroup" aria-label="Theme">
+          <button type="button" class="sl-segmented__btn" role="radio" aria-checked="false" tabindex="0" data-theme-choice="light" title="Light theme">
+            <span class="sl-icon sl-icon--md" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></span>
+            <span class="sl-visually-hidden">Light</span>
           </button>
-          <button type="button" data-theme-choice="dark" aria-pressed="false" title="Dark theme">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
-            <span class="visually-hidden">Dark</span>
+          <button type="button" class="sl-segmented__btn" role="radio" aria-checked="false" tabindex="-1" data-theme-choice="dark" title="Dark theme">
+            <span class="sl-icon sl-icon--md" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></span>
+            <span class="sl-visually-hidden">Dark</span>
           </button>
-          <button type="button" data-theme-choice="black" aria-pressed="false" title="Black theme, for OLED screens">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path class="icon-solid" d="M12 3a9 9 0 0 1 0 18Z"/></svg>
-            <span class="visually-hidden">Black</span>
+          <button type="button" class="sl-segmented__btn" role="radio" aria-checked="false" tabindex="-1" data-theme-choice="black" title="Black theme, for OLED screens">
+            <span class="sl-icon sl-icon--md" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="9"/><path fill="currentColor" stroke="none" d="M12 3a9 9 0 0 1 0 18Z"/></svg></span>
+            <span class="sl-visually-hidden">Black</span>
           </button>
         </div>
       </div>
@@ -64,17 +67,17 @@
             Silsila Labs builds a family of focused tools on one shared design system: calm interfaces, clear boundaries around your data, and software that stays out of your way.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#apps">
+            <a class="sl-button sl-button--primary sl-button--md" href="#apps">
               Explore the apps
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              <span class="sl-icon sl-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
             </a>
-            <a class="btn" href="#design-system">See the design system</a>
+            <a class="sl-button sl-button--ghost sl-button--md" href="#design-system">See the design system</a>
           </div>
         </div>
 
-        <aside class="family-card" aria-label="Silsila Labs app family">
+        <aside class="sl-card family-card" aria-label="Silsila Labs app family">
           <div class="family-card-head">
-            <img class="family-studio-mark" src="/assets/logos/silsila.svg" width="44" height="44" alt="Silsila Labs studio mark">
+            <span class="sl-app-icon sl-app-icon--md"><img class="sl-app-icon__img" src="/assets/logos/silsila.svg" alt="Silsila Labs studio mark" decoding="async"></span>
             <div>
               <div class="family-card-title">Silsila Labs</div>
               <div class="family-card-sub">Four apps, one design system</div>
@@ -83,7 +86,7 @@
 
           <div class="family-chain">
             <a class="family-row" href="#sifr" data-brand="sifr">
-              <img class="family-row-mark" src="/assets/logos/sifr.svg" width="40" height="40" alt="">
+              <span class="sl-app-icon sl-app-icon--md" data-brand="sifr" aria-hidden="true"><img class="sl-app-icon__img" src="/assets/logos/sifr.svg" alt="" decoding="async"></span>
               <div class="family-row-meta">
                 <div class="family-row-name">
                   <strong>Sifr</strong>
@@ -91,10 +94,10 @@
                 </div>
                 <span class="family-row-platform">Web · Android beta</span>
               </div>
-              <svg class="family-row-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+              <span class="sl-icon sl-icon--md sl-icon--flip-rtl family-row-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M9 6l6 6-6 6"/></svg></span>
             </a>
             <a class="family-row" href="#zewar" data-brand="zewar">
-              <img class="family-row-mark" src="/assets/logos/zewar.svg" width="40" height="40" alt="">
+              <span class="sl-app-icon sl-app-icon--md" data-brand="zewar" aria-hidden="true"><img class="sl-app-icon__img" src="/assets/logos/zewar.svg" alt="" decoding="async"></span>
               <div class="family-row-meta">
                 <div class="family-row-name">
                   <strong>Zewar</strong>
@@ -102,10 +105,10 @@
                 </div>
                 <span class="family-row-platform">Web</span>
               </div>
-              <svg class="family-row-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+              <span class="sl-icon sl-icon--md sl-icon--flip-rtl family-row-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M9 6l6 6-6 6"/></svg></span>
             </a>
             <a class="family-row" href="#sabr" data-brand="sabr">
-              <img class="family-row-mark" src="/assets/logos/sabr.svg" width="40" height="40" alt="">
+              <span class="sl-app-icon sl-app-icon--md" data-brand="sabr" aria-hidden="true"><img class="sl-app-icon__img" src="/assets/logos/sabr.svg" alt="" decoding="async"></span>
               <div class="family-row-meta">
                 <div class="family-row-name">
                   <strong>Sabr</strong>
@@ -113,10 +116,10 @@
                 </div>
                 <span class="family-row-platform">Android</span>
               </div>
-              <svg class="family-row-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+              <span class="sl-icon sl-icon--md sl-icon--flip-rtl family-row-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M9 6l6 6-6 6"/></svg></span>
             </a>
             <a class="family-row" href="#khabar" data-brand="khabar">
-              <span class="family-row-mark app-tile" aria-hidden="true"><svg viewBox="0 0 24 24"><rect width="20" height="15" x="2" y="7" rx="2"/><path d="M17 2l-5 5-5-5"/></svg></span>
+              <span class="sl-app-icon sl-app-icon--md" data-brand="khabar" aria-hidden="true"><span class="sl-icon sl-icon--md"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect width="20" height="15" x="2" y="7" rx="2"/><path d="M17 2l-5 5-5-5"/></svg></span></span>
               <div class="family-row-meta">
                 <div class="family-row-name">
                   <strong>Khabar</strong>
@@ -124,7 +127,7 @@
                 </div>
                 <span class="family-row-platform">Web · Homelab · In development</span>
               </div>
-              <svg class="family-row-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+              <span class="sl-icon sl-icon--md sl-icon--flip-rtl family-row-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M9 6l6 6-6 6"/></svg></span>
             </a>
           </div>
 
@@ -151,7 +154,7 @@
         </div>
 
         <div>
-          <h2 id="meaning-heading" class="visually-hidden">The meaning of Silsila</h2>
+          <h2 id="meaning-heading" class="sl-visually-hidden">The meaning of Silsila</h2>
           <p class="meaning-copy">
             Two open links form our mark. Every app we build belongs to the same family, sharing typography, spacing, focus states and honest feedback, without flattening them into copies of one another.
           </p>
@@ -171,17 +174,17 @@
         </div>
 
         <div class="apps-grid">
-          <article id="sifr" class="app-card" data-brand="sifr">
+          <article id="sifr" class="sl-card app-card" data-brand="sifr">
             <div class="app-card-top">
               <div class="app-ident">
-                <img class="app-mark" src="/assets/logos/sifr.svg" width="40" height="40" alt="">
+                <span class="sl-app-icon sl-app-icon--md" data-brand="sifr" aria-hidden="true"><img class="sl-app-icon__img" src="/assets/logos/sifr.svg" alt="" decoding="async"></span>
                 <div>
                   <span class="app-name">Sifr</span>
                   <span class="app-name-ar" lang="ar" dir="rtl">صفر</span>
                 </div>
               </div>
               <div class="app-tags">
-                <span class="platform-tag">Web · Android beta</span>
+                <span class="sl-badge sl-badge--primary">Web · Android beta</span>
               </div>
             </div>
 
@@ -197,28 +200,28 @@
             </ul>
 
             <div class="app-actions">
-              <a class="btn btn-primary" href="https://sifr.silsilalabs.com">
+              <a class="sl-button sl-button--primary sl-button--md" href="https://sifr.silsilalabs.com">
                 Visit Sifr
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                <span class="sl-icon sl-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
               </a>
-              <a class="btn btn-secondary-brand" href="https://github.com/silsilalabs/sifr-budget-tracker">
-                <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .6 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5 4-1.4 6.8-5.2 6.8-9.7C22 6.6 17.5 2 12 2z"/></svg>
+              <a class="sl-button sl-button--secondary sl-button--md" href="https://github.com/silsilalabs/sifr-budget-tracker">
+                <span class="sl-icon sl-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" focusable="false"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .6 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5 4-1.4 6.8-5.2 6.8-9.7C22 6.6 17.5 2 12 2z"/></svg></span>
                 Source on GitHub
               </a>
             </div>
           </article>
 
-          <article id="zewar" class="app-card" data-brand="zewar">
+          <article id="zewar" class="sl-card app-card" data-brand="zewar">
             <div class="app-card-top">
               <div class="app-ident">
-                <img class="app-mark" src="/assets/logos/zewar.svg" width="40" height="40" alt="">
+                <span class="sl-app-icon sl-app-icon--md" data-brand="zewar" aria-hidden="true"><img class="sl-app-icon__img" src="/assets/logos/zewar.svg" alt="" decoding="async"></span>
                 <div>
                   <span class="app-name">Zewar</span>
                   <span class="app-name-ar" lang="ar" dir="rtl">زیور</span>
                 </div>
               </div>
               <div class="app-tags">
-                <span class="platform-tag">Web</span>
+                <span class="sl-badge sl-badge--primary">Web</span>
               </div>
             </div>
 
@@ -234,28 +237,28 @@
             </ul>
 
             <div class="app-actions">
-              <a class="btn btn-primary" href="https://zewar.silsilalabs.com">
+              <a class="sl-button sl-button--primary sl-button--md" href="https://zewar.silsilalabs.com">
                 Visit Zewar
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                <span class="sl-icon sl-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
               </a>
-              <a class="btn btn-secondary-brand" href="https://github.com/silsilalabs/zewar-jewelery">
-                <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .6 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5 4-1.4 6.8-5.2 6.8-9.7C22 6.6 17.5 2 12 2z"/></svg>
+              <a class="sl-button sl-button--secondary sl-button--md" href="https://github.com/silsilalabs/zewar-jewelery">
+                <span class="sl-icon sl-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" focusable="false"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .6 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5 4-1.4 6.8-5.2 6.8-9.7C22 6.6 17.5 2 12 2z"/></svg></span>
                 Source on GitHub
               </a>
             </div>
           </article>
 
-          <article id="sabr" class="app-card" data-brand="sabr">
+          <article id="sabr" class="sl-card app-card" data-brand="sabr">
             <div class="app-card-top">
               <div class="app-ident">
-                <img class="app-mark" src="/assets/logos/sabr.svg" width="40" height="40" alt="">
+                <span class="sl-app-icon sl-app-icon--md" data-brand="sabr" aria-hidden="true"><img class="sl-app-icon__img" src="/assets/logos/sabr.svg" alt="" decoding="async"></span>
                 <div>
                   <span class="app-name">Sabr</span>
                   <span class="app-name-ar" lang="ar" dir="rtl">صبر</span>
                 </div>
               </div>
               <div class="app-tags">
-                <span class="platform-tag">Android</span>
+                <span class="sl-badge sl-badge--primary">Android</span>
               </div>
             </div>
 
@@ -271,29 +274,29 @@
             </ul>
 
             <div class="app-actions">
-              <a class="btn btn-primary" href="https://sabr.silsilalabs.com">
+              <a class="sl-button sl-button--primary sl-button--md" href="https://sabr.silsilalabs.com">
                 Visit Sabr
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                <span class="sl-icon sl-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
               </a>
-              <a class="btn btn-secondary-brand" href="https://github.com/silsilalabs/sabr-health-tracker">
-                <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .6 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5 4-1.4 6.8-5.2 6.8-9.7C22 6.6 17.5 2 12 2z"/></svg>
+              <a class="sl-button sl-button--secondary sl-button--md" href="https://github.com/silsilalabs/sabr-health-tracker">
+                <span class="sl-icon sl-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" focusable="false"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .6 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5 4-1.4 6.8-5.2 6.8-9.7C22 6.6 17.5 2 12 2z"/></svg></span>
                 Source on GitHub
               </a>
             </div>
           </article>
 
-          <article id="khabar" class="app-card" data-brand="khabar">
+          <article id="khabar" class="sl-card app-card" data-brand="khabar">
             <div class="app-card-top">
               <div class="app-ident">
-                <span class="app-mark app-tile" aria-hidden="true"><svg viewBox="0 0 24 24"><rect width="20" height="15" x="2" y="7" rx="2"/><path d="M17 2l-5 5-5-5"/></svg></span>
+                <span class="sl-app-icon sl-app-icon--md" data-brand="khabar" aria-hidden="true"><span class="sl-icon sl-icon--md"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect width="20" height="15" x="2" y="7" rx="2"/><path d="M17 2l-5 5-5-5"/></svg></span></span>
                 <div>
                   <span class="app-name">Khabar</span>
                   <span class="app-name-ar" lang="ar" dir="rtl">خبر</span>
                 </div>
               </div>
               <div class="app-tags">
-                <span class="platform-tag">Web · Homelab</span>
-                <span class="status-tag">In development</span>
+                <span class="sl-badge sl-badge--primary">Web · Homelab</span>
+                <span class="sl-badge sl-badge--neutral">In development</span>
               </div>
             </div>
 
@@ -309,8 +312,8 @@
             </ul>
 
             <div class="app-actions">
-              <a class="btn btn-primary" href="https://github.com/silsilalabs/khabar-media-tracker">
-                <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .6 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5 4-1.4 6.8-5.2 6.8-9.7C22 6.6 17.5 2 12 2z"/></svg>
+              <a class="sl-button sl-button--primary sl-button--md" href="https://github.com/silsilalabs/khabar-media-tracker">
+                <span class="sl-icon sl-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" focusable="false"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .6 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5 4-1.4 6.8-5.2 6.8-9.7C22 6.6 17.5 2 12 2z"/></svg></span>
                 Source on GitHub
               </a>
             </div>
@@ -329,12 +332,12 @@
 
         <div class="ds-grid">
           <div class="ds-copy">
-            <dl class="ds-stats">
-              <div><dt>Components</dt><dd class="num">60</dd></div>
-              <div><dt>App brands</dt><dd class="num">4</dd></div>
-              <div><dt>Themes</dt><dd class="num">3</dd></div>
-              <div><dt>Languages</dt><dd class="num">2</dd></div>
-            </dl>
+            <div class="ds-stats">
+              <div class="sl-stat"><div class="sl-stat__header"><span class="sl-text sl-text--label sl-tone-muted sl-weight-medium">Components</span></div><div class="sl-stat__value">60</div></div>
+              <div class="sl-stat"><div class="sl-stat__header"><span class="sl-text sl-text--label sl-tone-muted sl-weight-medium">App brands</span></div><div class="sl-stat__value">4</div></div>
+              <div class="sl-stat"><div class="sl-stat__header"><span class="sl-text sl-text--label sl-tone-muted sl-weight-medium">Themes</span></div><div class="sl-stat__value">3</div></div>
+              <div class="sl-stat"><div class="sl-stat__header"><span class="sl-text sl-text--label sl-tone-muted sl-weight-medium">Languages</span></div><div class="sl-stat__value">2</div></div>
+            </div>
 
             <ul class="ds-points">
               <li><strong>React 19 components on React Aria.</strong> Buttons, forms, MoneyField, PeriodPicker, Table, AppShell, BottomNav and more, each accessible from the start.</li>
@@ -349,12 +352,12 @@
             </div>
 
             <div class="app-actions">
-              <a class="btn btn-primary" href="https://www.npmjs.com/package/@silsilalabs/ui">
+              <a class="sl-button sl-button--primary sl-button--md" href="https://www.npmjs.com/package/@silsilalabs/ui">
                 View on npm
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                <span class="sl-icon sl-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
               </a>
-              <a class="btn" href="https://github.com/silsilalabs/ui">
-                <svg class="icon-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .6 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5 4-1.4 6.8-5.2 6.8-9.7C22 6.6 17.5 2 12 2z"/></svg>
+              <a class="sl-button sl-button--ghost sl-button--md" href="https://github.com/silsilalabs/ui">
+                <span class="sl-icon sl-icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" focusable="false"><path d="M12 2C6.5 2 2 6.6 2 12.2c0 4.5 2.9 8.3 6.8 9.7.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .6 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5 4-1.4 6.8-5.2 6.8-9.7C22 6.6 17.5 2 12 2z"/></svg></span>
                 Source on GitHub
               </a>
             </div>
@@ -364,69 +367,62 @@
             <div class="ds-controls">
               <div class="ds-control">
                 <span class="ds-control-label" id="brand-label">Brand</span>
-                <div class="chip-row" role="group" aria-labelledby="brand-label">
-                  <button type="button" class="chip" data-brand-choice="sifr" data-brand-label="Sifr" aria-pressed="true"><span class="chip-dot" data-brand="sifr" aria-hidden="true"></span>Sifr</button>
-                  <button type="button" class="chip" data-brand-choice="zewar" data-brand-label="Zewar" aria-pressed="false"><span class="chip-dot" data-brand="zewar" aria-hidden="true"></span>Zewar</button>
-                  <button type="button" class="chip" data-brand-choice="khabar" data-brand-label="Khabar" aria-pressed="false"><span class="chip-dot" data-brand="khabar" aria-hidden="true"></span>Khabar</button>
-                  <button type="button" class="chip" data-brand-choice="sabr" data-brand-label="Sabr" aria-pressed="false"><span class="chip-dot" data-brand="sabr" aria-hidden="true"></span>Sabr</button>
+                <div class="sl-segmented" role="radiogroup" aria-labelledby="brand-label">
+                  <button type="button" class="sl-segmented__btn" role="radio" aria-checked="true" tabindex="0" data-brand-choice="sifr" data-brand-label="Sifr"><span class="brand-dot" data-brand="sifr" aria-hidden="true"></span><span>Sifr</span></button>
+                  <button type="button" class="sl-segmented__btn" role="radio" aria-checked="false" tabindex="-1" data-brand-choice="zewar" data-brand-label="Zewar"><span class="brand-dot" data-brand="zewar" aria-hidden="true"></span><span>Zewar</span></button>
+                  <button type="button" class="sl-segmented__btn" role="radio" aria-checked="false" tabindex="-1" data-brand-choice="khabar" data-brand-label="Khabar"><span class="brand-dot" data-brand="khabar" aria-hidden="true"></span><span>Khabar</span></button>
+                  <button type="button" class="sl-segmented__btn" role="radio" aria-checked="false" tabindex="-1" data-brand-choice="sabr" data-brand-label="Sabr"><span class="brand-dot" data-brand="sabr" aria-hidden="true"></span><span>Sabr</span></button>
                 </div>
               </div>
               <div class="ds-control">
                 <span class="ds-control-label" id="theme-label">Theme</span>
-                <div class="chip-row" role="group" aria-labelledby="theme-label">
-                  <button type="button" class="chip" data-theme-choice="light" aria-pressed="false">Light</button>
-                  <button type="button" class="chip" data-theme-choice="dark" aria-pressed="false">Dark</button>
-                  <button type="button" class="chip" data-theme-choice="black" aria-pressed="false">Black</button>
+                <div class="sl-segmented" role="radiogroup" aria-labelledby="theme-label">
+                  <button type="button" class="sl-segmented__btn" role="radio" aria-checked="false" tabindex="0" data-theme-choice="light"><span>Light</span></button>
+                  <button type="button" class="sl-segmented__btn" role="radio" aria-checked="false" tabindex="-1" data-theme-choice="dark"><span>Dark</span></button>
+                  <button type="button" class="sl-segmented__btn" role="radio" aria-checked="false" tabindex="-1" data-theme-choice="black"><span>Black</span></button>
                 </div>
               </div>
               <div class="ds-control">
                 <span class="ds-control-label" id="dir-label">Language</span>
-                <div class="chip-row" role="group" aria-labelledby="dir-label">
-                  <button type="button" class="chip" data-dir-choice="ltr" aria-pressed="true">English</button>
-                  <button type="button" class="chip" data-dir-choice="rtl" aria-pressed="false" lang="ar">العربية</button>
+                <div class="sl-segmented" role="radiogroup" aria-labelledby="dir-label">
+                  <button type="button" class="sl-segmented__btn" role="radio" aria-checked="true" tabindex="0" data-dir-choice="ltr"><span>English</span></button>
+                  <button type="button" class="sl-segmented__btn" role="radio" aria-checked="false" tabindex="-1" data-dir-choice="rtl"><span lang="ar">العربية</span></button>
                 </div>
               </div>
             </div>
 
-            <div class="ui-preview" data-ui-preview data-brand="sifr" data-follow-theme dir="ltr" lang="en" aria-label="Preview of the design system" role="region">
+            <div class="sl-card sl-card--raised sl-card--pad-4 ui-preview" data-ui-preview data-brand="sifr" dir="ltr" lang="en" aria-label="Preview of the design system" role="region">
               <div class="pv-topbar">
-                <span class="pv-app" data-preview-brand-name>Sifr</span>
-                <span class="pv-badge" data-i18n-en="Beta" data-i18n-ar="تجريبي">Beta</span>
+                <span class="sl-heading sl-heading--title sl-tone-primary" data-preview-brand-name>Sifr</span>
+                <span class="sl-badge sl-badge--primary" data-i18n-en="Beta" data-i18n-ar="تجريبي">Beta</span>
               </div>
 
-              <div class="pv-stat">
-                <span class="pv-stat-label" data-i18n-en="This month" data-i18n-ar="هذا الشهر">This month</span>
-                <span class="pv-stat-value num" data-i18n-en="AED 4,280.50" data-i18n-ar="4,280.50 د.إ">AED 4,280.50</span>
-                <div class="pv-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="71" aria-label="Budget used"><span style="inline-size:71%"></span></div>
-                <span class="pv-stat-sub" data-i18n-en="71% of a AED 6,000 budget" data-i18n-ar="71% من ميزانية 6,000 د.إ">71% of a AED 6,000 budget</span>
+              <div class="sl-stat">
+                <div class="sl-stat__header"><span class="sl-text sl-text--label sl-tone-muted sl-weight-medium" data-i18n-en="This month" data-i18n-ar="هذا الشهر">This month</span></div>
+                <div class="sl-stat__value" data-i18n-en="AED 4,280.50" data-i18n-ar="4,280.50 د.إ">AED 4,280.50</div>
+                <div class="sl-progress"><div role="progressbar" aria-label="Budget used" aria-valuemin="0" aria-valuemax="100" aria-valuenow="71" class="sl-progress__track"><div class="sl-progress__bar" style="inline-size:71%"></div></div></div>
+                <span class="sl-text sl-text--caption sl-tone-muted sl-weight-regular" data-i18n-en="71% of a AED 6,000 budget" data-i18n-ar="71% من ميزانية 6,000 د.إ">71% of a AED 6,000 budget</span>
               </div>
 
-              <ul class="pv-list">
-                <li>
-                  <span class="pv-list-icon" aria-hidden="true"></span>
-                  <span class="pv-list-text"><strong data-i18n-en="Groceries" data-i18n-ar="البقالة">Groceries</strong><span data-i18n-en="Today" data-i18n-ar="اليوم">Today</span></span>
-                  <span class="pv-amount num" data-i18n-en="−312.00" data-i18n-ar="−312.00">−312.00</span>
-                </li>
-                <li>
-                  <span class="pv-list-icon" aria-hidden="true"></span>
-                  <span class="pv-list-text"><strong data-i18n-en="Salary" data-i18n-ar="الراتب">Salary</strong><span data-i18n-en="1 December" data-i18n-ar="1 ديسمبر">1 December</span></span>
-                  <span class="pv-amount pv-amount-in num" data-i18n-en="+18,500.00" data-i18n-ar="+18,500.00">+18,500.00</span>
-                </li>
+              <ul class="sl-card sl-list sl-list--divided pv-list">
+                <li class="sl-list-item"><div class="sl-list-item__row"><div class="sl-list-item__content"><div class="sl-list-item__leading"><span class="pv-list-icon" aria-hidden="true"></span></div><div class="sl-list-item__main"><span class="sl-text sl-text--body sl-tone-default sl-weight-medium" data-i18n-en="Groceries" data-i18n-ar="البقالة">Groceries</span><span class="sl-text sl-text--label sl-tone-muted sl-weight-regular" data-i18n-en="Today" data-i18n-ar="اليوم">Today</span></div></div><div class="sl-list-item__trailing"><span class="sl-amount sl-tabular sl-amount--expense sl-amount--md" dir="ltr">−312.00</span></div></div></li>
+                <li class="sl-list-item"><div class="sl-list-item__row"><div class="sl-list-item__content"><div class="sl-list-item__leading"><span class="pv-list-icon" aria-hidden="true"></span></div><div class="sl-list-item__main"><span class="sl-text sl-text--body sl-tone-default sl-weight-medium" data-i18n-en="Salary" data-i18n-ar="الراتب">Salary</span><span class="sl-text sl-text--label sl-tone-muted sl-weight-regular" data-i18n-en="1 December" data-i18n-ar="1 ديسمبر">1 December</span></div></div><div class="sl-list-item__trailing"><span class="sl-amount sl-tabular sl-amount--income sl-amount--md" dir="ltr">+18,500.00</span></div></div></li>
               </ul>
 
-              <div class="pv-switch-row">
-                <span id="pv-switch-label" data-i18n-en="Remind me before bills are due" data-i18n-ar="ذكّرني قبل موعد الفواتير">Remind me before bills are due</span>
-                <button type="button" class="pv-switch" role="switch" aria-checked="true" aria-labelledby="pv-switch-label" data-preview-switch><span></span></button>
-              </div>
+              <label class="sl-choice pv-switch-row" data-selected="true">
+                <span class="sl-visually-hidden"><input type="checkbox" role="switch" checked data-preview-switch></span>
+                <span class="sl-switch__track" aria-hidden="true"><span class="sl-switch__thumb"></span></span>
+                <span class="sl-choice__text"><span data-i18n-en="Remind me before bills are due" data-i18n-ar="ذكّرني قبل موعد الفواتير">Remind me before bills are due</span></span>
+              </label>
 
-              <p class="pv-message" data-i18n-en="Saved. Your budget is up to date." data-i18n-ar="تم الحفظ. ميزانيتك محدّثة.">Saved. Your budget is up to date.</p>
+              <p role="status" class="sl-inline-message sl-inline-message--success"><span aria-hidden="true" class="sl-icon sl-icon--xs sl-tone-inherit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg></span><span data-i18n-en="Saved. Your budget is up to date." data-i18n-ar="تم الحفظ. ميزانيتك محدّثة.">Saved. Your budget is up to date.</span></p>
 
               <div class="pv-actions">
-                <button type="button" class="pv-btn pv-btn-primary" data-i18n-en="Add transaction" data-i18n-ar="إضافة معاملة">Add transaction</button>
-                <button type="button" class="pv-btn" data-i18n-en="Cancel" data-i18n-ar="إلغاء">Cancel</button>
+                <button type="button" class="sl-button sl-button--primary sl-button--md" data-i18n-en="Add transaction" data-i18n-ar="إضافة معاملة">Add transaction</button>
+                <button type="button" class="sl-button sl-button--ghost sl-button--md" data-i18n-en="Cancel" data-i18n-ar="إلغاء">Cancel</button>
               </div>
             </div>
-            <p class="ds-demo-note">A preview drawn with the package&rsquo;s tokens. The React components themselves live in the apps.</p>
+            <p class="ds-demo-note">Built from the package&rsquo;s own stylesheet and component markup, so it changes when the library does.</p>
           </div>
         </div>
       </div>
@@ -474,7 +470,7 @@
           </div>
         </div>
 
-        <div class="system-panel" aria-labelledby="system-heading">
+        <div class="sl-card system-panel" aria-labelledby="system-heading">
           <div class="system-panel-head">
             <h3 id="system-heading">One system, distinct identities</h3>
             <p>Shared neutral ground, with a palette of its own for each app.</p>
@@ -532,8 +528,8 @@
           <p>Reach out by email or explore the public repositories on GitHub. Privacy and data requests can be sent anytime.</p>
         </div>
         <div class="contact-actions">
-          <a class="btn btn-primary" href="mailto:hello@silsilalabs.com">hello@silsilalabs.com</a>
-          <a class="btn" href="/privacy/">Privacy policy</a>
+          <a class="sl-button sl-button--primary sl-button--md" href="mailto:hello@silsilalabs.com">hello@silsilalabs.com</a>
+          <a class="sl-button sl-button--ghost sl-button--md" href="/privacy/">Privacy policy</a>
         </div>
       </div>
     </section>
@@ -543,18 +539,20 @@
     <div class="wrap">
       <div class="footer-top">
         <a class="footer-brand" href="/" aria-label="Silsila Labs — Home">
-          <img class="logo-light" src="/assets/logos/silsila-lockup.svg" width="105" height="28" alt="Silsila Labs">
-          <img class="logo-dark" src="/assets/logos/silsila-lockup-on-dark.svg" width="105" height="28" alt="Silsila Labs">
+          <span class="sl-logo sl-logo--lockup sl-logo--sm">
+            <img class="sl-logo__img logo-light" src="/assets/logos/silsila-lockup.svg" width="105" height="28" alt="Silsila Labs" decoding="async">
+            <img class="sl-logo__img logo-dark" src="/assets/logos/silsila-lockup-on-dark.svg" width="105" height="28" alt="Silsila Labs" decoding="async">
+          </span>
         </a>
 
         <div class="footer-links">
-          <a href="#apps">Apps</a>
-          <a href="#design-system">Design system</a>
-          <a href="#principles">Philosophy</a>
-          <a href="/privacy/">Privacy policy</a>
-          <a href="https://github.com/silsilalabs">GitHub</a>
-          <a href="https://www.npmjs.com/package/@silsilalabs/ui">npm</a>
-          <a href="mailto:hello@silsilalabs.com">hello@silsilalabs.com</a>
+          <a class="sl-link sl-link--muted sl-link--underline-hover" href="#apps">Apps</a>
+          <a class="sl-link sl-link--muted sl-link--underline-hover" href="#design-system">Design system</a>
+          <a class="sl-link sl-link--muted sl-link--underline-hover" href="#principles">Philosophy</a>
+          <a class="sl-link sl-link--muted sl-link--underline-hover" href="/privacy/">Privacy policy</a>
+          <a class="sl-link sl-link--muted sl-link--underline-hover" href="https://github.com/silsilalabs">GitHub</a>
+          <a class="sl-link sl-link--muted sl-link--underline-hover" href="https://www.npmjs.com/package/@silsilalabs/ui">npm</a>
+          <a class="sl-link sl-link--muted sl-link--underline-hover" href="mailto:hello@silsilalabs.com">hello@silsilalabs.com</a>
         </div>
       </div>
 
